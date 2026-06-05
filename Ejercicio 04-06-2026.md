@@ -1,4 +1,7 @@
 
+## EJERCICIOS PARA DOMINAR JAVASCRIPT
+
+
 Enunciado 1: Una tienda de café requiere automatizar la generación de sus tickets de venta. Para ello, se deben declarar las variables producto, precioUnitario y cantidad. A partir de dichas variables, se deberá calcular el costo total mediante una operación matemática. Finalmente, utilice un template literal para mostrar un resumen del pedido que incluya el costo total calculado.
 
 Ejemplo de salida esperada:
@@ -40,3 +43,4 @@ Ejercicio 2:  Modificar el ejercicio anterior para usar el concepto de funciones
  totalPagar();
 ```
  
+
